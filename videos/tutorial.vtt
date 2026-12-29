@@ -1,0 +1,132 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:02.980
+Here is how to use the toolkit.
+
+2
+00:00:03.020 --> 00:00:08.679
+Our example is an elderly aid
+programme, and the data are simulated.
+
+3
+00:00:09.029 --> 00:00:11.249
+Open the toolkit in your browser.
+
+4
+00:00:11.289 --> 00:00:17.169
+You can use your own Excel or CSV
+file, or try a ready-loaded example.
+
+5
+00:00:17.209 --> 00:00:21.086
+We start with an example
+that has records missing.
+
+6
+00:00:21.436 --> 00:00:24.176
+Tell the toolkit how people were chosen.
+
+7
+00:00:24.216 --> 00:00:28.256
+Here, an income cut-off decided who got aid.
+
+8
+00:00:28.296 --> 00:00:31.336
+The toolkit suggests
+regression discontinuity,
+
+9
+00:00:31.376 --> 00:00:36.915
+which compares people just inside the
+cut-off with people just outside it.
+
+10
+00:00:37.265 --> 00:00:39.285
+Click Check the data.
+
+11
+00:00:39.325 --> 00:00:41.845
+The toolkit answers "Not yet".
+
+12
+00:00:41.885 --> 00:00:47.145
+Incomes were kept in bands, and applicants
+who were refused were left out.
+
+13
+00:00:47.185 --> 00:00:50.635
+The data guide shows what
+to record next time.
+
+14
+00:00:50.985 --> 00:00:54.325
+Now we open the same programme
+with complete records,
+
+15
+00:00:54.365 --> 00:00:56.625
+and check the data again.
+
+16
+00:00:56.665 --> 00:01:00.906
+All four items are ready, so
+we click Show the effect.
+
+17
+00:01:01.256 --> 00:01:05.416
+Each dot is the average for
+a small group of people.
+
+18
+00:01:05.456 --> 00:01:08.636
+The jump at the cut-off is the effect.
+
+19
+00:01:08.676 --> 00:01:13.976
+Elderly aid raised monthly
+food spending by about RM43,
+
+20
+00:01:14.016 --> 00:01:20.398
+and the 95 per cent range
+runs from RM27 to RM53.
+
+21
+00:01:20.948 --> 00:01:25.248
+A simple comparison would
+have said minus RM26,
+
+22
+00:01:25.288 --> 00:01:27.636
+which points the wrong way.
+
+23
+00:01:27.986 --> 00:01:29.546
+Can we trust it?
+
+24
+00:01:29.586 --> 00:01:32.046
+Here, all checks passed.
+
+25
+00:01:32.086 --> 00:01:37.996
+Move the slider to see whether the effect
+holds with a narrower or wider window.
+
+26
+00:01:38.346 --> 00:01:41.586
+Print a one-page summary for your report.
+
+27
+00:01:41.626 --> 00:01:48.988
+If you have no data yet, the toolkit can
+plan the records to keep from the start.
+
+28
+00:01:49.338 --> 00:01:50.918
+Now it is your turn.
+
+29
+00:01:50.958 --> 00:01:53.826
+Open an example and try it.
